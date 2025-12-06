@@ -1,0 +1,56 @@
+O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi4_assertions.sv {1 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi4_assertions.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module axi4_assertions
+
+Top level modules:
+	axi4_assertions
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Top.sv {1 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module AXI_Top
+
+Top level modules:
+	AXI_Top
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_PortClass.sv {1 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_PortClass.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package AXI_PortClass_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/Macros.sv {1 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/Macros.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Testbench.sv {2 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Testbench.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Warning: O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Testbench.sv(2): (vlog-13233) Design unit "AXI_Testbench_sv_unit" already exists and will be overwritten. Overwriting SystemVerilog $unit with different source files.
+-- Compiling package AXI_Testbench_sv_unit
+-- Importing package AXI_PortClass_pkg
+-- Compiling module AXI_Testbench
+
+Top level modules:
+	AXI_Testbench
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Interface.sv {1 {vlog -work work -vopt -sv -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/AXI_Interface.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface AXI_Interface
+
+Top level modules:
+	--none--
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi4.v {1 {vlog -work work -vopt -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi4.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module axi4
+
+Top level modules:
+	axi4
+
+} {} {}} O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi_memory.v {1 {vlog -work work -vopt -stats=none O:/Digital_Verification_Diploma/Hassan_Khaled/Projects/AXI_SV_Project/axi_memory.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module axi4_memory
+
+Top level modules:
+	axi4_memory
+
+} {} {}}

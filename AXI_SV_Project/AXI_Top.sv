@@ -1,0 +1,52 @@
+`timescale 1ns/1ps
+`define CLOCK_PERIOD 10
+module AXI_Top();
+	
+	bit ACLK;
+	
+	always begin
+		ACLK = 1;
+		forever begin
+			#(`CLOCK_PERIOD/2);
+			ACLK = ~ACLK;
+		end
+	end
+
+	AXI_Interface AXI_IF(ACLK);
+	
+	axi4 #(
+		.DATA_WIDTH   ( 32  ),
+		.ADDR_WIDTH   ( 16  ),
+		.MEMORY_DEPTH ( 1024)
+	) AXI_DUT(
+		.ACLK(ACLK),
+		.ARESETn(AXI_IF.ARESETn),
+		.AWADDR(AXI_IF.AWADDR),
+		.AWLEN(AXI_IF.AWLEN),
+		.AWSIZE(AXI_IF.AWSIZE),
+		.AWVALID(AXI_IF.AWVALID),
+		.AWREADY(AXI_IF.AWREADY),
+		.WDATA(AXI_IF.WDATA),
+		.WVALID(AXI_IF.WVALID),
+		.WLAST(AXI_IF.WLAST),
+		.WREADY(AXI_IF.WREADY),
+		.BRESP(AXI_IF.BRESP),
+		.BVALID(AXI_IF.BVALID),
+		.BREADY(AXI_IF.BREADY),
+		.ARADDR(AXI_IF.ARADDR),
+		.ARLEN(AXI_IF.ARLEN),
+		.ARSIZE(AXI_IF.ARSIZE),
+		.ARVALID(AXI_IF.ARVALID),
+		.ARREADY(AXI_IF.ARREADY),
+		.RDATA(AXI_IF.RDATA),
+		.RRESP(AXI_IF.RRESP),
+		.RVALID(AXI_IF.RVALID),
+		.RLAST(AXI_IF.RLAST),
+		.RREADY(AXI_IF.RREADY)
+	);
+	
+	bind AXI_DUT axi4_assertions A1(.*);
+	
+	AXI_Testbench tb(AXI_IF);
+	
+endmodule
